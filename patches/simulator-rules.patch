@@ -1,0 +1,29 @@
+diff --git a/UmaSimulator/Game/Game.cpp b/UmaSimulator/Game/Game.cpp
+index 8dd1238..ac0d2b5 100644
+--- a/UmaSimulator/Game/Game.cpp
++++ b/UmaSimulator/Game/Game.cpp
+@@ -4,2 +4,10 @@
+ using namespace std;
++// UMA-Pacer: 0-based turns with no support card chain event (bilibili cv32865270).
++static bool isSupportCardChainEventTurn(int turn)
++{
++  static const int blocked[] = { 0, 24, 30, 34, 36, 37, 38, 39, 48, 50, 54, 58, 60, 61, 62, 63, 71 };
++  for (int t : blocked)
++    if (turn == t) return false;
++  return true;
++}
+ static bool randBool(mt19937_64& rand, double p)
+@@ -680,3 +688,3 @@ void Game::runRace(int basicFiveStatusBonus, int basicPtBonus)
+   addAllStatus(fiveStatusBonus);
+-  skillPt += basicPtBonus;
++  skillPt += ptBonus;
+ }
+@@ -1519,2 +1527,3 @@ void Game::checkRandomEvents(std::mt19937_64& rand)
+   if (randBool(rand, GameConstants::EventProb))
++  if (isSupportCardChainEventTurn(turn)) // UMA-Pacer
+   {
+@@ -1533,3 +1542,3 @@ void Game::checkRandomEvents(std::mt19937_64& rand)
+     }
+-    if (randBool(rand, 0.5))
++    if (randBool(rand, 0.65)) // UMA-Pacer: was 0.5
+     {

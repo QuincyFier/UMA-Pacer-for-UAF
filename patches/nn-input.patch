@@ -1,0 +1,28 @@
+diff --git a/UmaSimulator/Game/Protocol.cpp b/UmaSimulator/Game/Protocol.cpp
+index afff826..22f6d1b 100644
+--- a/UmaSimulator/Game/Protocol.cpp
++++ b/UmaSimulator/Game/Protocol.cpp
+@@ -55,5 +55,5 @@ bool Game::loadGameFromJson(std::string jsonStr)
+     skillPt = j["skillPt"];
+     ptScoreRate = j.contains("ptScoreRate") ? double(j["ptScoreRate"]) : GameConstants::ScorePtRate;
+-    ptScoreRate = j["isQieZhe"] ? ptScoreRate * 1.1 : GameConstants::ScorePtRate;
++    ptScoreRate = j["isQieZhe"] ? ptScoreRate * 1.1 : ptScoreRate;
+     //TODO:SkillScore
+     failureRateBias= j["failureRateBias"];
+diff --git a/UmaSimulator/NeuralNet/NNInput.cpp b/UmaSimulator/NeuralNet/NNInput.cpp
+index 04d0c55..3557ed3 100644
+--- a/UmaSimulator/NeuralNet/NNInput.cpp
++++ b/UmaSimulator/NeuralNet/NNInput.cpp
+@@ -455,4 +455,12 @@ void Game::getNNInputV1(float* buf, const SearchParam& param) const
+     }
+   }
++  // UMA-Pacer: the block above writes 9 values per person with a stride of 7, so later writes overwrite the chairman's
++  // guts/wiz flags (and the reporter's, when the third person is written). Repeat them in four unused channels:
++  // 280/281 = chairman in guts/wiz, 282/283 = reporter in guts/wiz.
++  for (int p = 0; p < 2; p++)
++    for (int tr = 3; tr < 5; tr++)
++      for (int i = 0; i < 5; i++)
++        if (personDistribution[tr][i] == p + 6)
++          buf[c + 23 + p * 2 + (tr - 3)] = 1.0;
+   c += 3 * 9;
+ 

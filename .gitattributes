@@ -1,0 +1,4 @@
+# Keep weights and patches byte for byte (no line ending conversion)
+model.txt -text
+*.patch -text
+*.pth binary
