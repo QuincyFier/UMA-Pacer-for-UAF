@@ -2,6 +2,8 @@
 
 赛马娘 UAF 剧本育成辅助模型
 
+[English](README_EN.md)
+
 UMA-Pacer for UAF 是赛马娘 UAF 剧本的神经网络权重，以 [hzyhhzy/UmaAi](https://github.com/hzyhhzy/UmaAi) 公开的模型为起点，用自对弈数据训练得到。
 
 和原作者相同，这是一个育成辅助模型，提供回合选择参考，培养目标由玩家决定。模型的目标只以**评价点**为优先。
