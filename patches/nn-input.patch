@@ -9,6 +9,19 @@ index afff826..22f6d1b 100644
 +    ptScoreRate = j["isQieZhe"] ? ptScoreRate * 1.1 : ptScoreRate;
      //TODO:SkillScore
      failureRateBias= j["failureRateBias"];
+diff --git a/UmaSimulator/NeuralNet/Model_cuda.cpp b/UmaSimulator/NeuralNet/Model_cuda.cpp
+index 34bc281..590dff4 100644
+--- a/UmaSimulator/NeuralNet/Model_cuda.cpp
++++ b/UmaSimulator/NeuralNet/Model_cuda.cpp
+@@ -200,7 +200,7 @@ void ModelWeight::load(std::string path)
+   assert(fs.good());
+   string modelType;
+   fs >> modelType;
+-  assert(modelType == "ems");
++  assert(modelType == "ems" || modelType == "EM"); // EM: new name of ems (UMA-Pacer for UAF)
+   int p1, p2, p3, p4, p5;
+   fs >> p1 >> p2 >> p3 >> p4 >> p5;
+   assert(p1 == encoderLayer);
 diff --git a/UmaSimulator/NeuralNet/NNInput.cpp b/UmaSimulator/NeuralNet/NNInput.cpp
 index 04d0c55..3557ed3 100644
 --- a/UmaSimulator/NeuralNet/NNInput.cpp

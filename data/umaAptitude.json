@@ -1,0 +1,1056 @@
+{
+ "source": "master.mdb card_rarity_data (rarity 5), file dated 2022-11-28",
+ "scale": "1..8 = G F E D C B A S",
+ "aptitudes": [
+  {
+   "id": 100101,
+   "name": "[特别梦想家]特别周",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 100102,
+   "name": "[雀跃♪维他命心拍]特别周",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 100103,
+   "name": "[日本第一总大将]特别周",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 100201,
+   "name": "[无声无瑕]无声铃鹿",
+   "turf": 7,
+   "dirt": 1,
+   "short": 4,
+   "mile": 7,
+   "middle": 7,
+   "long": 3
+  },
+  {
+   "id": 100301,
+   "name": "[无上喜悦]东海帝王",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 3,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 100302,
+   "name": "[飞跃地平线]东海帝王",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 3,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 100401,
+   "name": "[绯红方程式]丸善斯基",
+   "turf": 7,
+   "dirt": 4,
+   "short": 6,
+   "mile": 7,
+   "middle": 6,
+   "long": 5
+  },
+  {
+   "id": 100402,
+   "name": "[飞跃☆夏夜]丸善斯基",
+   "turf": 7,
+   "dirt": 4,
+   "short": 6,
+   "mile": 7,
+   "middle": 6,
+   "long": 5
+  },
+  {
+   "id": 100501,
+   "name": "[流星歌舞剧]富士奇石",
+   "turf": 7,
+   "dirt": 2,
+   "short": 6,
+   "mile": 7,
+   "middle": 6,
+   "long": 3
+  },
+  {
+   "id": 100502,
+   "name": "[闪耀之星]富士奇石",
+   "turf": 7,
+   "dirt": 2,
+   "short": 6,
+   "mile": 7,
+   "middle": 6,
+   "long": 3
+  },
+  {
+   "id": 100601,
+   "name": "[星光鼓动]小栗帽",
+   "turf": 7,
+   "dirt": 6,
+   "short": 3,
+   "mile": 7,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 100602,
+   "name": "[奇迹的白星]小栗帽",
+   "turf": 7,
+   "dirt": 6,
+   "short": 3,
+   "mile": 7,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 100701,
+   "name": "[赤色纷争者]黄金船",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 100702,
+   "name": "[RUN！乱！Launcher！！]黄金船",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 100801,
+   "name": "[极速狂飙]伏特加",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 7,
+   "middle": 7,
+   "long": 2
+  },
+  {
+   "id": 100802,
+   "name": "[不冻的生命之水]伏特加",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 7,
+   "middle": 7,
+   "long": 3
+  },
+  {
+   "id": 100901,
+   "name": "[蓝色・顶点]大和赤骥",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 7,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 100902,
+   "name": "[绯色的星月之夜]大和赤骥",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 6,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 101001,
+   "name": "[狂野・边境]大树快车",
+   "turf": 7,
+   "dirt": 6,
+   "short": 7,
+   "mile": 7,
+   "middle": 3,
+   "long": 1
+  },
+  {
+   "id": 101002,
+   "name": "[Bubblegum☆Memories]大树快车",
+   "turf": 7,
+   "dirt": 6,
+   "short": 7,
+   "mile": 7,
+   "middle": 3,
+   "long": 1
+  },
+  {
+   "id": 101101,
+   "name": "[穿岩之蓝]草上飞",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 7,
+   "middle": 6,
+   "long": 7
+  },
+  {
+   "id": 101102,
+   "name": "[圣翡翠・治愈师]草上飞",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 7,
+   "middle": 6,
+   "long": 7
+  },
+  {
+   "id": 101201,
+   "name": "[亚马逊・青金石]菱亚马逊",
+   "turf": 7,
+   "dirt": 3,
+   "short": 4,
+   "mile": 7,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 101301,
+   "name": "[Elegance・Line]目白麦昆",
+   "turf": 7,
+   "dirt": 3,
+   "short": 1,
+   "mile": 2,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 101302,
+   "name": "[天空的尽头]目白麦昆",
+   "turf": 7,
+   "dirt": 3,
+   "short": 1,
+   "mile": 2,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 101303,
+   "name": "[涟漪淑女]目白麦昆",
+   "turf": 7,
+   "dirt": 3,
+   "short": 1,
+   "mile": 2,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 101401,
+   "name": "[小鹰☆Número 1]神鹰",
+   "turf": 7,
+   "dirt": 6,
+   "short": 2,
+   "mile": 7,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 101402,
+   "name": "[库库尔坎·格斗家]神鹰",
+   "turf": 7,
+   "dirt": 6,
+   "short": 2,
+   "mile": 7,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 101501,
+   "name": "['O sole suo！]好歌剧",
+   "turf": 7,
+   "dirt": 3,
+   "short": 1,
+   "mile": 3,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 101502,
+   "name": "[初晴・青之绚烂]好歌剧",
+   "turf": 7,
+   "dirt": 3,
+   "short": 1,
+   "mile": 3,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 101601,
+   "name": "[独行侠]成田白仁",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 6,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 101701,
+   "name": "[万王之王]鲁道夫象征",
+   "turf": 7,
+   "dirt": 1,
+   "short": 3,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 101702,
+   "name": "[皓月的神射手]鲁道夫象征",
+   "turf": 7,
+   "dirt": 1,
+   "short": 3,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 101801,
+   "name": "[女王之路]气槽",
+   "turf": 7,
+   "dirt": 1,
+   "short": 5,
+   "mile": 6,
+   "middle": 7,
+   "long": 3
+  },
+  {
+   "id": 101802,
+   "name": "[橡木・王冠]气槽",
+   "turf": 7,
+   "dirt": 1,
+   "short": 5,
+   "mile": 6,
+   "middle": 7,
+   "long": 3
+  },
+  {
+   "id": 101901,
+   "name": "[超特急！全彩特殊PP]爱丽数码",
+   "turf": 7,
+   "dirt": 7,
+   "short": 2,
+   "mile": 7,
+   "middle": 7,
+   "long": 1
+  },
+  {
+   "id": 101902,
+   "name": "[爱丽♡僵尸]爱丽数码",
+   "turf": 7,
+   "dirt": 7,
+   "short": 2,
+   "mile": 7,
+   "middle": 7,
+   "long": 1
+  },
+  {
+   "id": 102001,
+   "name": "[青云Thumbing]青云天空",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 102002,
+   "name": "[猫咪舞会]青云天空",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 102101,
+   "name": "[疾风迅雷]玉藻十字",
+   "turf": 7,
+   "dirt": 2,
+   "short": 1,
+   "mile": 3,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 102102,
+   "name": "[勇猛鸣神]玉藻十字",
+   "turf": 7,
+   "dirt": 2,
+   "short": 1,
+   "mile": 3,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 102201,
+   "name": "[高贵三叶草]美妙姿势",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 7,
+   "middle": 7,
+   "long": 5
+  },
+  {
+   "id": 102202,
+   "name": "[Titania]美妙姿势",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 7,
+   "middle": 7,
+   "long": 5
+  },
+  {
+   "id": 102301,
+   "name": "[pf.胜利方程式…]琵琶晨光",
+   "turf": 7,
+   "dirt": 2,
+   "short": 2,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 102302,
+   "name": "[圣夜胭脂・颂歌]琵琶晨光",
+   "turf": 7,
+   "dirt": 2,
+   "short": 2,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 102401,
+   "name": "[竞争☆领域]摩耶重炮",
+   "turf": 7,
+   "dirt": 3,
+   "short": 4,
+   "mile": 4,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 102402,
+   "name": "[日光・花束]摩耶重炮",
+   "turf": 7,
+   "dirt": 3,
+   "short": 4,
+   "mile": 4,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 102501,
+   "name": "[匍匐黯影]曼城茶座",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 2,
+   "middle": 6,
+   "long": 7
+  },
+  {
+   "id": 102601,
+   "name": "[MB-19890425]美浦波旁",
+   "turf": 7,
+   "dirt": 1,
+   "short": 5,
+   "mile": 6,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 102602,
+   "name": "[CODE：淋面]美浦波旁",
+   "turf": 7,
+   "dirt": 1,
+   "short": 5,
+   "mile": 6,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 102701,
+   "name": "[Straight・Line]目白赖恩",
+   "turf": 7,
+   "dirt": 1,
+   "short": 3,
+   "mile": 5,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 102801,
+   "name": "[曙☆a la moda]菱曙",
+   "turf": 7,
+   "dirt": 2,
+   "short": 7,
+   "mile": 6,
+   "middle": 2,
+   "long": 1
+  },
+  {
+   "id": 102901,
+   "name": "[楚楚可怜的六出之花]雪之美人",
+   "turf": 7,
+   "dirt": 6,
+   "short": 4,
+   "mile": 7,
+   "middle": 7,
+   "long": 3
+  },
+  {
+   "id": 103001,
+   "name": "[蔷薇之梦]米浴",
+   "turf": 7,
+   "dirt": 1,
+   "short": 3,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 103002,
+   "name": "[化妆吸血鬼！]米浴",
+   "turf": 7,
+   "dirt": 1,
+   "short": 3,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 103101,
+   "name": "[全时狂热]艾尼斯风神",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 7,
+   "middle": 7,
+   "long": 5
+  },
+  {
+   "id": 103201,
+   "name": "[速子-技术]爱丽速子",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 4,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 103301,
+   "name": "[星光夜想曲]爱慕织姬",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 5,
+   "middle": 7,
+   "long": 5
+  },
+  {
+   "id": 103401,
+   "name": "[稻荷所缘江户紫]稻荷一",
+   "turf": 7,
+   "dirt": 7,
+   "short": 2,
+   "mile": 6,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 103402,
+   "name": "[梦之金原]稻荷一",
+   "turf": 7,
+   "dirt": 7,
+   "short": 2,
+   "mile": 6,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 103501,
+   "name": "[奔向胜利！]胜利奖券",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 2,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 103502,
+   "name": "[Dream Deliverer]胜利奖券",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 2,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 103601,
+   "name": "[unsigned]空中神宫",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 3,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 103701,
+   "name": "[冠军地位]荣进闪耀",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 2,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 103702,
+   "name": "[COLLECT・巧克力职人]荣进闪耀",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 2,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 103901,
+   "name": "[粉色公主]川上公主",
+   "turf": 7,
+   "dirt": 1,
+   "short": 4,
+   "mile": 6,
+   "middle": 7,
+   "long": 2
+  },
+  {
+   "id": 104001,
+   "name": "[真我/1928]黄金城市",
+   "turf": 7,
+   "dirt": 4,
+   "short": 2,
+   "mile": 7,
+   "middle": 6,
+   "long": 6
+  },
+  {
+   "id": 104002,
+   "name": "[秋樱舞者]黄金城市",
+   "turf": 7,
+   "dirt": 4,
+   "short": 2,
+   "mile": 7,
+   "middle": 6,
+   "long": 6
+  },
+  {
+   "id": 104101,
+   "name": "[樱花，前进！]樱花进王",
+   "turf": 7,
+   "dirt": 1,
+   "short": 7,
+   "mile": 6,
+   "middle": 1,
+   "long": 1
+  },
+  {
+   "id": 104201,
+   "name": "[Rocket☆Star]采珠",
+   "turf": 7,
+   "dirt": 2,
+   "short": 7,
+   "mile": 7,
+   "middle": 3,
+   "long": 1
+  },
+  {
+   "id": 104401,
+   "name": "[悬铃木・魔女]东商变革",
+   "turf": 7,
+   "dirt": 1,
+   "short": 3,
+   "mile": 7,
+   "middle": 7,
+   "long": 4
+  },
+  {
+   "id": 104501,
+   "name": "[潺潺溪流]超级溪流",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 1,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 104502,
+   "name": "[雪纺丝带Mummy]超级溪流",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 1,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 104601,
+   "name": "[绝对☆LOVE]醒目飞鹰",
+   "turf": 3,
+   "dirt": 7,
+   "short": 6,
+   "mile": 7,
+   "middle": 7,
+   "long": 3
+  },
+  {
+   "id": 104602,
+   "name": "[黄昏Triumph]醒目飞鹰",
+   "turf": 3,
+   "dirt": 7,
+   "short": 6,
+   "mile": 7,
+   "middle": 7,
+   "long": 3
+  },
+  {
+   "id": 104801,
+   "name": "[Pops☆Joker]东瀛佐敦",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 2,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 104901,
+   "name": "[死中求活]中山庆典",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 5,
+   "middle": 7,
+   "long": 6
+  },
+  {
+   "id": 105001,
+   "name": "[尽管如此]成田大进",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 4,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 105002,
+   "name": "[Difference・Engineer]成田大进",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 4,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 105101,
+   "name": "[层层花瓣]西野花",
+   "turf": 7,
+   "dirt": 2,
+   "short": 7,
+   "mile": 7,
+   "middle": 3,
+   "long": 1
+  },
+  {
+   "id": 105201,
+   "name": "[乌拉拉一等奖♪]春丽",
+   "turf": 1,
+   "dirt": 7,
+   "short": 7,
+   "mile": 6,
+   "middle": 1,
+   "long": 1
+  },
+  {
+   "id": 105202,
+   "name": "[初春乌拉拉♪盛开樱花花]春丽",
+   "turf": 1,
+   "dirt": 7,
+   "short": 7,
+   "mile": 7,
+   "middle": 1,
+   "long": 1
+  },
+  {
+   "id": 105301,
+   "name": "[黑铁的大志]青竹回忆",
+   "turf": 7,
+   "dirt": 4,
+   "short": 7,
+   "mile": 7,
+   "middle": 5,
+   "long": 1
+  },
+  {
+   "id": 105601,
+   "name": "[运气上升☆幸福万来]待兼福来",
+   "turf": 7,
+   "dirt": 2,
+   "short": 2,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 105602,
+   "name": "[吉兆·初岚]待兼福来",
+   "turf": 7,
+   "dirt": 2,
+   "short": 2,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 105801,
+   "name": "[苍蓝/怒涛]名将怒涛",
+   "turf": 7,
+   "dirt": 3,
+   "short": 1,
+   "mile": 2,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 105802,
+   "name": "[Dot-o'-Lantern]名将怒涛",
+   "turf": 7,
+   "dirt": 3,
+   "short": 1,
+   "mile": 2,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 105901,
+   "name": "[Twisted・Line]目白多伯",
+   "turf": 7,
+   "dirt": 1,
+   "short": 3,
+   "mile": 7,
+   "middle": 7,
+   "long": 2
+  },
+  {
+   "id": 105902,
+   "name": "[假日・蓝宝石]目白多伯",
+   "turf": 7,
+   "dirt": 1,
+   "short": 3,
+   "mile": 7,
+   "middle": 7,
+   "long": 2
+  },
+  {
+   "id": 106001,
+   "name": "[一品红缎带]优秀素质",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 106002,
+   "name": "[RUN＆WIN]优秀素质",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 106101,
+   "name": "[绿宝石之王]圣王光环",
+   "turf": 7,
+   "dirt": 1,
+   "short": 7,
+   "mile": 6,
+   "middle": 6,
+   "long": 5
+  },
+  {
+   "id": 106102,
+   "name": "[洁白崇高的应援服]圣王光环",
+   "turf": 7,
+   "dirt": 1,
+   "short": 7,
+   "mile": 6,
+   "middle": 6,
+   "long": 5
+  },
+  {
+   "id": 106201,
+   "name": "[邦邦邦Tiltott]待兼诗歌剧",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 4,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 106401,
+   "name": "[Line Breakthrough]目白善信",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 2,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 106701,
+   "name": "[天然莹彩]里见光钻",
+   "turf": 7,
+   "dirt": 1,
+   "short": 1,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 106801,
+   "name": "[锦上・大判神轿]北部玄驹",
+   "turf": 7,
+   "dirt": 1,
+   "short": 3,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 106901,
+   "name": "[日下开山・樱满天]樱花千代王",
+   "turf": 7,
+   "dirt": 1,
+   "short": 3,
+   "mile": 7,
+   "middle": 7,
+   "long": 3
+  },
+  {
+   "id": 107101,
+   "name": "[Clinochlore・Line]目白阿尔丹",
+   "turf": 7,
+   "dirt": 2,
+   "short": 3,
+   "mile": 6,
+   "middle": 7,
+   "long": 4
+  },
+  {
+   "id": 107201,
+   "name": "[四白流星的猛袭]八重无敌",
+   "turf": 7,
+   "dirt": 3,
+   "short": 1,
+   "mile": 6,
+   "middle": 7,
+   "long": 3
+  },
+  {
+   "id": 107401,
+   "name": "[Brunissage・Line]目白光明",
+   "turf": 7,
+   "dirt": 1,
+   "short": 2,
+   "mile": 5,
+   "middle": 7,
+   "long": 7
+  },
+  {
+   "id": 107801,
+   "name": "[Fluttertail Spirit]也文摄辉",
+   "turf": 7,
+   "dirt": 4,
+   "short": 6,
+   "mile": 7,
+   "middle": 7,
+   "long": 1
+  },
+  {
+   "id": 108701,
+   "name": "[Flare]真弓快车",
+   "turf": 7,
+   "dirt": 1,
+   "short": 7,
+   "mile": 6,
+   "middle": 1,
+   "long": 1
+  },
+  {
+   "id": 109801,
+   "name": "[阴阳八卦☆开运衣]小林历奇",
+   "turf": 2,
+   "dirt": 7,
+   "short": 5,
+   "mile": 7,
+   "middle": 7,
+   "long": 1
+  },
+  {
+   "id": 110001,
+   "name": "[Butterfly Sting]奇锐骏",
+   "turf": 1,
+   "dirt": 7,
+   "short": 4,
+   "mile": 7,
+   "middle": 7,
+   "long": 3
+  }
+ ]
+}

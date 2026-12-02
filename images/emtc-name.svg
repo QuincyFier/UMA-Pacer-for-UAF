@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+  <style>
+    .big{font-size:76px;font-weight:800;fill:#fff}
+    .en{font-size:20px;font-weight:700}
+    .zh{font-size:15px;font-weight:600;fill:#1F2937}
+    .d{font-size:13px;fill:#4B5563}
+    .bar{font-size:15px;font-weight:700;fill:#fff}
+    .bs{font-size:13px;fill:#fff}
+  </style>
+  <rect x="1" y="1" width="998" height="538" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="500" y="60" text-anchor="middle" style="font-size:22px;font-weight:700;fill:#111827">EMTC：新模型的结构改动</text>
+
+  <!-- E -->
+  <rect x="60" y="96" width="205" height="236" rx="14" fill="#EAF1FB" stroke="#3B6FB6" stroke-width="2"/>
+  <rect x="60" y="96" width="205" height="100" rx="14" fill="#3B6FB6"/>
+  <rect x="60" y="180" width="205" height="16" fill="#3B6FB6"/>
+  <text x="162" y="174" text-anchor="middle" class="big">E</text>
+  <text x="162" y="226" text-anchor="middle" class="en" fill="#3B6FB6">Encoder</text>
+  <text x="162" y="250" text-anchor="middle" class="zh">编码层</text>
+  <text x="162" y="282" text-anchor="middle" class="d">6 张支援卡和全局特征</text>
+  <text x="162" y="302" text-anchor="middle" class="d">放在一起编码</text>
+
+  <!-- M -->
+  <rect x="285" y="96" width="205" height="236" rx="14" fill="#EAF1FB" stroke="#3B6FB6" stroke-width="2"/>
+  <rect x="285" y="96" width="205" height="100" rx="14" fill="#3B6FB6"/>
+  <rect x="285" y="180" width="205" height="16" fill="#3B6FB6"/>
+  <text x="387" y="174" text-anchor="middle" class="big">M</text>
+  <text x="387" y="226" text-anchor="middle" class="en" fill="#3B6FB6">MLP</text>
+  <text x="387" y="250" text-anchor="middle" class="zh">多层感知机</text>
+  <text x="387" y="282" text-anchor="middle" class="d">把编码结果变成</text>
+  <text x="387" y="302" text-anchor="middle" class="d">动作分数和估分</text>
+
+  <!-- T -->
+  <rect x="510" y="96" width="205" height="236" rx="14" fill="#FDF1E4" stroke="#D9822B" stroke-width="2"/>
+  <rect x="510" y="96" width="205" height="100" rx="14" fill="#D9822B"/>
+  <rect x="510" y="180" width="205" height="16" fill="#D9822B"/>
+  <text x="612" y="174" text-anchor="middle" class="big">T</text>
+  <text x="612" y="226" text-anchor="middle" class="en" fill="#D9822B">Talk</text>
+  <text x="612" y="250" text-anchor="middle" class="zh">相谈头</text>
+  <text x="612" y="282" text-anchor="middle" class="d">告诉网络相谈换色以后</text>
+  <text x="612" y="302" text-anchor="middle" class="d">各个训练会变成什么样</text>
+
+  <!-- C -->
+  <rect x="735" y="96" width="205" height="236" rx="14" fill="#E6F4EC" stroke="#2E8B57" stroke-width="2"/>
+  <rect x="735" y="96" width="205" height="100" rx="14" fill="#2E8B57"/>
+  <rect x="735" y="180" width="205" height="16" fill="#2E8B57"/>
+  <text x="837" y="174" text-anchor="middle" class="big">C</text>
+  <text x="837" y="226" text-anchor="middle" class="en" fill="#2E8B57">Competition</text>
+  <text x="837" y="250" text-anchor="middle" class="zh">大会头</text>
+  <text x="837" y="282" text-anchor="middle" class="d">告诉网络每个动作做完</text>
+  <text x="837" y="302" text-anchor="middle" class="d">离 UAF 大会要求还差多少</text>
+
+  <!-- composition bars -->
+  <rect x="60" y="356" width="430" height="44" rx="10" fill="#3B6FB6"/>
+  <text x="80" y="384" class="bar">EM</text>
+  <text x="124" y="384" class="bs">原项目的结构（原名 ems）· Gen0–Gen4</text>
+
+  <rect x="60" y="410" width="655" height="44" rx="10" fill="#D9822B"/>
+  <rect x="60" y="410" width="460" height="44" rx="10" fill="#3B6FB6"/>
+  <rect x="510" y="410" width="20" height="44" fill="#D9822B"/>
+  <text x="80" y="438" class="bar">EMT</text>
+  <text x="132" y="438" class="bs">EM + 相谈头（原名 emh）· Gen4h、gen5h1</text>
+
+  <rect x="60" y="464" width="880" height="44" rx="10" fill="#2E8B57"/>
+  <rect x="60" y="464" width="460" height="44" rx="10" fill="#3B6FB6"/>
+  <rect x="510" y="464" width="225" height="44" fill="#D9822B"/>
+  <text x="80" y="492" class="bar">EMTC</text>
+  <text x="140" y="492" class="bs">EMT + 大会头（原名 emc）· 下一步，模型还没发布</text>
+</svg>

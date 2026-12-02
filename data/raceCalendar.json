@@ -1,0 +1,1553 @@
+{
+ "source": "master.mdb single_mode_program (base_program_id 0), file dated 2022-11-28",
+ "grades": "1 = G1, 2 = G2 or G3; OP and lower dropped",
+ "turns": [
+  {
+   "turn": 13,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "函館ジュニアステークス"
+    }
+   ]
+  },
+  {
+   "turn": 15,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "新潟ジュニアステークス"
+    }
+   ]
+  },
+  {
+   "turn": 16,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "小倉ジュニアステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "札幌ジュニアステークス"
+    }
+   ]
+  },
+  {
+   "turn": 18,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "サウジアラビアロイヤルカップ"
+    }
+   ]
+  },
+  {
+   "turn": 19,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "アルテミスステークス"
+    }
+   ]
+  },
+  {
+   "turn": 20,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1400,
+     "name": "京王杯ジュニアステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1400,
+     "name": "ファンタジーステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "デイリー杯ジュニアステークス"
+    }
+   ]
+  },
+  {
+   "turn": 21,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "東京スポーツ杯ジュニアステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "京都ジュニアステークス"
+    }
+   ]
+  },
+  {
+   "turn": 22,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "阪神ジュベナイルフィリーズ"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "朝日杯フューチュリティステークス"
+    }
+   ]
+  },
+  {
+   "turn": 23,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "全日本ジュニア優駿"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "ホープフルステークス"
+    }
+   ]
+  },
+  {
+   "turn": 24,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "シンザン記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "フェアリーステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "京成杯"
+    }
+   ]
+  },
+  {
+   "turn": 26,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "クイーンカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "きさらぎ賞"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "共同通信杯"
+    }
+   ]
+  },
+  {
+   "turn": 28,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1400,
+     "name": "フィリーズレビュー"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "チューリップ賞"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "弥生賞"
+    }
+   ]
+  },
+  {
+   "turn": 29,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1400,
+     "name": "ファルコンステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "スプリングステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "フラワーカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "毎日杯"
+    }
+   ]
+  },
+  {
+   "turn": 30,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "桜花賞"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "皐月賞"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "マリーンカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "ニュージーランドトロフィー"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "アーリントンカップ"
+    }
+   ]
+  },
+  {
+   "turn": 31,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "フローラステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2400,
+     "name": "青葉賞"
+    }
+   ]
+  },
+  {
+   "turn": 32,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "NHKマイルカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2200,
+     "name": "京都新聞杯"
+    }
+   ]
+  },
+  {
+   "turn": 33,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2400,
+     "name": "オークス"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2400,
+     "name": "東京優駿（日本ダービー）"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "葵ステークス"
+    }
+   ]
+  },
+  {
+   "turn": 34,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "安田記念"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 2100,
+     "name": "関東オークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "エプソムカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "鳴尾記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "マーメイドステークス"
+    }
+   ]
+  },
+  {
+   "turn": 35,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2200,
+     "name": "宝塚記念"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "ユニコーンステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "函館スプリントステークス"
+    }
+   ]
+  },
+  {
+   "turn": 36,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 2000,
+     "name": "ジャパンダートダービー"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1400,
+     "name": "プロキオンステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "スパーキングレディーカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "CBC賞"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "ラジオNIKKEI賞"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "七夕賞"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "函館記念"
+    }
+   ]
+  },
+  {
+   "turn": 37,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 2000,
+     "name": "マーキュリーカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1000,
+     "name": "アイビスサマーダッシュ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "中京記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "クイーンステークス"
+    }
+   ]
+  },
+  {
+   "turn": 38,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1700,
+     "name": "エルムステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "レパードステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "関屋記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "小倉記念"
+    }
+   ]
+  },
+  {
+   "turn": 39,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1200,
+     "name": "クラスターカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "北九州記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "キーンランドカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "札幌記念"
+    }
+   ]
+  },
+  {
+   "turn": 40,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "セントウルステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "京成杯オータムハンデキャップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "ローズステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "新潟記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "紫苑ステークス"
+    }
+   ]
+  },
+  {
+   "turn": 41,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "スプリンターズステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "さざんかテレビ杯"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 2000,
+     "name": "シリウスステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2200,
+     "name": "オールカマー"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2200,
+     "name": "セントライト記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2400,
+     "name": "神戸新聞杯"
+    }
+   ]
+  },
+  {
+   "turn": 42,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "マイルチャンピオンシップ南部杯"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1200,
+     "name": "東京盃"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "レディスプレリュード"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "毎日王冠"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "府中ウマ娘ステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2400,
+     "name": "京都大賞典"
+    }
+   ]
+  },
+  {
+   "turn": 43,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "天皇賞（秋）"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "秋華賞"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 3000,
+     "name": "菊花賞"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1400,
+     "name": "スワンステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "富士ステークス"
+    }
+   ]
+  },
+  {
+   "turn": 44,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 1200,
+     "name": "JBCスプリント"
+    },
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "JBCレディスクラシック"
+    },
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 2000,
+     "name": "JBCクラシック"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2200,
+     "name": "エリザベス女王杯"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "武蔵野ステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "みやこステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "福島記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2500,
+     "name": "アルゼンチン共和国杯"
+    }
+   ]
+  },
+  {
+   "turn": 45,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "マイルチャンピオンシップ"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2400,
+     "name": "ジャパンカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "京阪杯"
+    }
+   ]
+  },
+  {
+   "turn": 46,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "チャンピオンズカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1200,
+     "name": "カペラステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "クイーン賞"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "ターコイズステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "チャレンジカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "中日新聞杯"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 3600,
+     "name": "ステイヤーズステークス"
+    }
+   ]
+  },
+  {
+   "turn": 47,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 2000,
+     "name": "東京大賞典"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2500,
+     "name": "有馬記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1400,
+     "name": "阪神カップ"
+    }
+   ]
+  },
+  {
+   "turn": 48,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "京都金杯"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "中山金杯"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "愛知杯"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2400,
+     "name": "日経新春杯"
+    }
+   ]
+  },
+  {
+   "turn": 49,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1400,
+     "name": "根岸ステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "東海ステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "TCK女王盃"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "シルクロードステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2200,
+     "name": "アメリカJCC"
+    }
+   ]
+  },
+  {
+   "turn": 50,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 2100,
+     "name": "川崎記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "東京新聞杯"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2200,
+     "name": "京都記念"
+    }
+   ]
+  },
+  {
+   "turn": 51,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "フェブラリーステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1400,
+     "name": "京都ウマ娘ステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1400,
+     "name": "阪急杯"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "中山記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "小倉大賞典"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 3400,
+     "name": "ダイヤモンドステークス"
+    }
+   ]
+  },
+  {
+   "turn": 52,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 2100,
+     "name": "エンプレス杯"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "オーシャンステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "中山ウマ娘ステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "金鯱賞"
+    }
+   ]
+  },
+  {
+   "turn": 53,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "高松宮記念"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "大阪杯"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "マーチステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 2400,
+     "name": "ダイオライト記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2500,
+     "name": "日経賞"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 3000,
+     "name": "阪神大賞典"
+    }
+   ]
+  },
+  {
+   "turn": 54,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "マリーンカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "アンタレスステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "阪神ウマ娘ステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "ダービー卿チャレンジトロフィー"
+    }
+   ]
+  },
+  {
+   "turn": 55,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 3200,
+     "name": "天皇賞（春）"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1200,
+     "name": "東京スプリント"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "マイラーズカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "福島ウマ娘ステークス"
+    }
+   ]
+  },
+  {
+   "turn": 56,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "かしわ記念"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "ヴィクトリアマイル"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1400,
+     "name": "京王杯スプリングカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "新潟大賞典"
+    }
+   ]
+  },
+  {
+   "turn": 57,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1900,
+     "name": "平安ステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2500,
+     "name": "目黒記念"
+    }
+   ]
+  },
+  {
+   "turn": 58,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "安田記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "エプソムカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "鳴尾記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "マーメイドステークス"
+    }
+   ]
+  },
+  {
+   "turn": 59,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 2000,
+     "name": "帝王賞"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2200,
+     "name": "宝塚記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "函館スプリントステークス"
+    }
+   ]
+  },
+  {
+   "turn": 60,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1400,
+     "name": "プロキオンステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "スパーキングレディーカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "CBC賞"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "七夕賞"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "函館記念"
+    }
+   ]
+  },
+  {
+   "turn": 61,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 2000,
+     "name": "マーキュリーカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1000,
+     "name": "アイビスサマーダッシュ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "中京記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "クイーンステークス"
+    }
+   ]
+  },
+  {
+   "turn": 62,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1700,
+     "name": "エルムステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "関屋記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "小倉記念"
+    }
+   ]
+  },
+  {
+   "turn": 63,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1200,
+     "name": "クラスターカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "北九州記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "キーンランドカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "札幌記念"
+    }
+   ]
+  },
+  {
+   "turn": 64,
+   "races": [
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "セントウルステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "京成杯オータムハンデキャップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "新潟記念"
+    }
+   ]
+  },
+  {
+   "turn": 65,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "スプリンターズステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "さざんかテレビ杯"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 2000,
+     "name": "シリウスステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2200,
+     "name": "オールカマー"
+    }
+   ]
+  },
+  {
+   "turn": 66,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "マイルチャンピオンシップ南部杯"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1200,
+     "name": "東京盃"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "レディスプレリュード"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "毎日王冠"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1800,
+     "name": "府中ウマ娘ステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2400,
+     "name": "京都大賞典"
+    }
+   ]
+  },
+  {
+   "turn": 67,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "天皇賞（秋）"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1400,
+     "name": "スワンステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "富士ステークス"
+    }
+   ]
+  },
+  {
+   "turn": 68,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 1200,
+     "name": "JBCスプリント"
+    },
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "JBCレディスクラシック"
+    },
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 2000,
+     "name": "JBCクラシック"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2200,
+     "name": "エリザベス女王杯"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1600,
+     "name": "武蔵野ステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "みやこステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "福島記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2500,
+     "name": "アルゼンチン共和国杯"
+    }
+   ]
+  },
+  {
+   "turn": 69,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "マイルチャンピオンシップ"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2400,
+     "name": "ジャパンカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1200,
+     "name": "京阪杯"
+    }
+   ]
+  },
+  {
+   "turn": 70,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "チャンピオンズカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1200,
+     "name": "カペラステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "dirt",
+     "distance": 1800,
+     "name": "クイーン賞"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1600,
+     "name": "ターコイズステークス"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "チャレンジカップ"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 2000,
+     "name": "中日新聞杯"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 3600,
+     "name": "ステイヤーズステークス"
+    }
+   ]
+  },
+  {
+   "turn": 71,
+   "races": [
+    {
+     "grade": 1,
+     "ground": "dirt",
+     "distance": 2000,
+     "name": "東京大賞典"
+    },
+    {
+     "grade": 1,
+     "ground": "turf",
+     "distance": 2500,
+     "name": "有馬記念"
+    },
+    {
+     "grade": 2,
+     "ground": "turf",
+     "distance": 1400,
+     "name": "阪神カップ"
+    }
+   ]
+  }
+ ]
+}
