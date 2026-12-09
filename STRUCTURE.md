@@ -8,7 +8,7 @@
 |---|---|---|
 | **EM** | 原项目的结构（原项目叫 `ems`） | Gen0–Gen4 |
 | **EMT** | EM + 相谈头（**T**alk） | Gen4h、gen5h1 |
-| **EMTC** | EMT + 大会头（**C**ompetition） | 还没有发布 |
+| **EMTC** | EMT + 大会头（**C**ompetition） | Gen5 |
 
 三种结构的**输入都是同样的 1121 列，输出都是同样的 56 列**（见 [INPUT.md](INPUT.md)）。新加的头不需要额外的输入：它们用到的特征都是从这 1121 列里直接算出来的。参数都是 `(1, 256, 2, 256, 256)`。
 
@@ -70,8 +70,8 @@ net.eval()
 out = net(x)  # x: [行数, 1121] 的 float32 张量
 ```
 
-这些代码和训练时用的代码，在 512 个真实局面上对 Gen0、Gen4、Gen4h、gen5h1 和一个 EMTC 模型的输出逐位相同，两组特征也逐位相同。
+这些代码和训练时用的代码，在 512 个真实局面上对 Gen0、Gen4、Gen4h、gen5h1 和 Gen5 的输出逐位相同，两组特征也逐位相同。
 
 - 这里只有 Python 版本，没有 CUDA 和 ONNX 的实现。原项目的程序（包括打了补丁的）**读不了 EMT 和 EMTC**。
-- `model.txt` 里 EMT 多出的权重写在最后（`talkhead_w`、`talkhead_b`），格式和其他层相同。
+- `model.txt` 里 EMT 多出的权重写在最后（`talkhead_w`、`talkhead_b`），EMTC 再接着写 `comphead_w`、`comphead_b`，格式和其他层相同。
 - 特征的规则按原项目 `Game.cpp` 的写法整理，**没有和游戏逐项核对**。

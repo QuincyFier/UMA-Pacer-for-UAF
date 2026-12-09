@@ -2,8 +2,8 @@
 # See STRUCTURE.md for a diagram and an explanation of what each type adds.
 #
 #   EM   (called "ems" in hzyhhzy/UmaAi): encoder + MLP, unchanged from the original project. Gen0-Gen4.
-#   EMT  = EM + talk head (Talk).                Gen4h, gen5h1.
-#   EMTC = EMT + competition head (Competition). No model of this type is released yet.
+#   EMT  = EM + talk head (Talk).                 Gen4h, gen5h1.
+#   EMTC = EMT + competition head (Competition). Gen5.
 #
 # Input: [batch, 1121] (see INPUT.md). Output: [batch, 56] (53 policy logits + 3 value outputs).
 # The talk and competition heads read nothing but the same 1121 inputs; the input format is the same for all three types.
