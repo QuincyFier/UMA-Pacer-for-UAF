@@ -36,7 +36,7 @@ Gen0–Gen3 只按回合判断能不能比赛（第 13–71 回合都能选比�
 判断用到的两份数据在 [`data`](data) 文件夹里，是从游戏数据里导出的，数据中写了来源：
 
 - [`raceCalendar.json`](data/raceCalendar.json)：每个回合的 G1 和 G2、G3 比赛（G2 和 G3 合并成等级 2；OP 及以下没有收录），带场地和距离。回合从 0 开始，和输入一致。
-- [`umaAptitude.json`](data/umaAptitude.json)：各马娘（按角色卡的 id）的场地和距离适应性，1–8 对应 G F E D C B A S。
+- [`umaAptitude.json`](data/umaAptitude.json)：各马娘（按角色卡的 id）的场地和距离适应性，1–8 对应 G F E D C B A S。马娘的中文名来自 [Trainers' Legend G 译文仓库](https://github.com/MinamiChiwa/Trainers-Legend-G-TRANS)，按 CC BY-NC-SA 4.0 许可使用。
 
 “能跑”的算法：
 
@@ -77,7 +77,7 @@ git apply path/to/simulator-rules.patch
 ```
 
 - 使用 Gen1–Gen4 时，需要 `nn-input.patch`。Gen4 还要按上一节填第 577、578 列，补丁**不会**生成这两列。
-- Gen4h、gen5h1 是 EMT 结构，Gen5 是 EMTC 结构，原版程序（包括打了补丁的）都读不了，只能参考 [STRUCTURE.md](STRUCTURE.md) 和 [`reference`](reference) 里的 Python 代码自己实现。
+- Gen4h、gen5h1 是 EMT 结构，Gen5、Gen6 是 EMTC 结构，原版程序（包括打了补丁的）都读不了，只能参考 [STRUCTURE.md](STRUCTURE.md) 和 [`reference`](reference) 里的 Python 代码自己实现。
 - 想让模拟器使用上面的三条规则时，再加上 `simulator-rules.patch`。它包含 Gen2 起使用的规则；Gen1 的训练数据没有使用比赛 pt 那一条。Gen4 起的比赛日历规则不在补丁里。
 - 两份补丁互不影响，先用哪一份都可以。原项目的部分源码使用 GBK 编码，修改时请不要转换文件编码。
 - 补丁只修改代码，不会让默认的 ONNX 后端直接读取 `model.txt` 或 `model.pth`。

@@ -53,17 +53,17 @@
   <!-- composition bars -->
   <rect x="60" y="356" width="430" height="44" rx="10" fill="#3B6FB6"/>
   <text x="80" y="384" class="bar">EM</text>
-  <text x="124" y="384" class="bs">原项目的结构（原名 ems）· Gen0–Gen4</text>
+  <text x="124" y="384" class="bs">原项目的结构 · Gen0–Gen4</text>
 
   <rect x="60" y="410" width="655" height="44" rx="10" fill="#D9822B"/>
   <rect x="60" y="410" width="460" height="44" rx="10" fill="#3B6FB6"/>
   <rect x="510" y="410" width="20" height="44" fill="#D9822B"/>
   <text x="80" y="438" class="bar">EMT</text>
-  <text x="132" y="438" class="bs">EM + 相谈头（原名 emh）· Gen4h、gen5h1</text>
+  <text x="132" y="438" class="bs">EM + 相谈头 · Gen4h、gen5h1</text>
 
   <rect x="60" y="464" width="880" height="44" rx="10" fill="#2E8B57"/>
   <rect x="60" y="464" width="460" height="44" rx="10" fill="#3B6FB6"/>
   <rect x="510" y="464" width="225" height="44" fill="#D9822B"/>
   <text x="80" y="492" class="bar">EMTC</text>
-  <text x="140" y="492" class="bs">EMT + 大会头（原名 emc）· Gen5</text>
+  <text x="140" y="492" class="bs">EMT + 大会头 · Gen5、Gen6</text>
 </svg>

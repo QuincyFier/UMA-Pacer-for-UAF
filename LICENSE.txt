@@ -24,3 +24,11 @@ SOFTWARE.
 ---
 
 The files in the data/ folder are derived from the game data of Umamusume: Pretty Derby and are not covered by this license. All rights to the game and its data belong to their respective owners.
+
+The Chinese character names in data/umaAptitude.json come from the Trainers' Legend G translation repository
+(https://github.com/MinamiChiwa/Trainers-Legend-G-TRANS), by MinamiChiwa and its contributors
+(credits: https://github.com/MinamiChiwa/Trainers-Legend-G-TRANS/blob/master/translation-progress.md).
+They are licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), which requires
+attribution, does not allow commercial use, and requires adaptations to be shared under the same license.
+The names were extracted and combined with aptitude values from the game data. Some translations in that repository
+were made by the game's official Chinese publishers, who hold the rights to them.
