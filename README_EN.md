@@ -6,7 +6,7 @@ A training assistant model for the UAF scenario in Umamusume: Pretty Derby
 
 UMA-Pacer for UAF provides neural network weights for the UAF scenario in Umamusume: Pretty Derby. It starts from the model released by [hzyhhzy/UmaAi](https://github.com/hzyhhzy/UmaAi) and is trained further on self-play data.
 
-Like the original project, this is a training assistant: it suggests what to do each turn, while players decide their own training goals. The model itself optimizes only for **evaluation points** (the final rating score).
+Like the original project, this is a training assistant: it suggests what to do each turn, while players decide their own training goals. The training target is **evaluation points** (the final rating score), while this project focuses on staying close to the actual game and supporting commonly used decks.
 
 Compared with the original, this project improves the model's evaluation point performance, but focuses more on making the simulation closer to the game (such as support card chain events and skill points from races) and on optimizing for support cards and decks commonly used in UAF. Overall, it is better suited to common Team Stadium and Champions Meeting decks. It may not work as well with less common support cards or decks, especially decks without Ryoka Tsurugi (都留岐涼花).
 
@@ -91,7 +91,6 @@ The two images below are in Chinese.
 
 Updated on 2026-12-22. Plans may change.
 
-- Current work is focused on two programs: a tool based on Xiaoheiban (小黑板) that can use AI, and an automated training program.
 - Gen6 is currently planned to be the last generation before the scenario update. Small updates may follow, depending on how things go.
 
 ---
